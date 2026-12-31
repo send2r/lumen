@@ -75,3 +75,5 @@ p{margin:16px auto 21px}.display{margin-top:22px}.caption{gap:6px}.caption div{m
 .features{grid-template-columns:1fr;gap:30px;padding:38px 0}.features p{margin:0;max-width:100%}
 #install{padding:45px 0}footer{flex-wrap:wrap;height:auto;padding:22px 0;gap:18px;font-size:13px}
 }
+#share{color:var(--accent);padding:12px 0}
+#share:hover{text-decoration:underline}

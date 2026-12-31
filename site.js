@@ -39,3 +39,22 @@ for (const b of document.querySelectorAll('[data-mode]')) b.onclick = () => {
   $('libraryShot').alt = mode==='dark' ? 'Dark library with artwork tiles' : 'Light song list with blue controls';
   for (const item of b.parentElement.children) item.setAttribute('aria-pressed',item===b);
 };
+const share = $('share');
+const link = 'https://send2r.github.io/lumen/';
+if (navigator.share || navigator.clipboard) {
+  share.hidden = false;
+  if (!navigator.share) share.textContent = 'Copy Lumen link';
+  share.onclick = async () => {
+    try {
+      if (navigator.share) {
+        await navigator.share({title:'Lumen for Mac',url:link});
+      } else {
+        await navigator.clipboard.writeText(link);
+        share.textContent='Link copied';
+        setTimeout(()=>share.textContent='Copy Lumen link',2200);
+      }
+    } catch (error) {
+      if (error.name !== 'AbortError') window.prompt('Copy this link',link);
+    }
+  };
+}

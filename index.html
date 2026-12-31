@@ -2,10 +2,21 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lumen — Music in motion for macOS</title>
+<title>Lumen — Native Mac music player with five real-time visualizers</title>
 <meta name="description" content="Play your local music on Mac. Explore five real-time visualizers, stereo meters, a searchable library and Core Audio output in Lumen.">
-<meta property="og:image" content="https://send2r.github.io/lumen/assets/warp.webp">
-<link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="style.css?v=d9d9505"><script defer src="site.js"></script>
+<link rel="canonical" href="https://send2r.github.io/lumen/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://send2r.github.io/lumen/">
+<meta property="og:title" content="Lumen — Music in motion for Mac">
+<meta property="og:description" content="Play local FLAC and MP3 files with Hark, MilkDrop, stereo VU meters, Retro and Spectrum Analyzer. Free preview for Apple silicon.">
+<meta property="og:image" content="https://send2r.github.io/lumen/assets/lumen.png">
+<meta property="og:image:alt" content="Lumen for Mac beside Hark’s violet Warp pattern">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Lumen","url":"https://send2r.github.io/lumen/","applicationCategory":"MultimediaApplication","operatingSystem":"macOS 26 or later","processorRequirements":"Apple silicon","softwareVersion":"1.0.1 preview","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"image":"https://send2r.github.io/lumen/assets/lumen.png","screenshot":"https://send2r.github.io/lumen/assets/dark.webp","description":"Native Mac music player for local audio with five real-time visualizers and optional exclusive DAC output."}
+</script>
+<link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="style.css?v=101"><script defer src="site.js?v=101"></script>
 </head>
 <body>
 <header><a class="brand" href="./"><img src="assets/icon.png" width="44" height="44" alt="">Lumen</a>
@@ -18,10 +29,10 @@
 <h2>Music in <em>motion.</em></h2>
 <p>Play your own music. Watch every beat take shape, from a flick of the needle to a spiral of light.</p>
 <div class="actions">
-<a class="download" href="https://github.com/send2r/lumen/releases/download/v1.0-preview/Lumen-1.0-preview-arm64.dmg"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download for Mac</a>
+<a class="download" href="https://github.com/send2r/lumen/releases/download/v1.0.1-preview/Lumen-1.0.1-preview-arm64.dmg"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download for Mac</a>
 <a class="coffee" href="https://buymeacoffee.com/send2r">Buy me a coffee <span aria-hidden="true">↗</span></a>
 </div>
-<div class="meta">Free preview 1.0 · 23.5 MB<br>Apple silicon · macOS 26+ · <a href="#install">Unnotarized</a></div></div>
+<div class="meta">Free preview 1.0.1 · 23.5 MB<br>Apple silicon · macOS 26+ · <a href="#install">Unnotarized</a></div></div>
 <div class="display">
 <div id="frame"><img id="shot" src="assets/warp.webp" alt="Violet beads forming a luminous radial pattern in Hark" fetchpriority="high"></div>
 <div class="caption"><button id="prev" aria-label="Previous screenshot">←</button><div aria-live="polite"><small id="count">01 / 10</small><strong id="name">Hark · Warp</strong></div><button id="next" aria-label="Next screenshot">→</button></div>
@@ -35,13 +46,13 @@
 <section class="features"><article><small>01 / Sound</small><h3>Listen locally</h3><p>Play FLAC, MP3 and more offline. Click the format badge to see the audio path or choose exclusive output for a compatible DAC.</p></article>
 <article><small>02 / Stage</small><h3>Go fullscreen</h3><p>Press ⌘2 for Stage, then F to fill the screen. Move the pointer to bring the transport controls back.</p></article>
 <article><small>03 / Hark</small><h3>Shape the light</h3><p>Use ↑ and ↓ to explore seven presets. Press M to hold a favorite, then 8, 9 or 0 to add layers of glow.</p></article></section>
-<section id="install"><small><i></i> Version 1.0 preview</small><h2>Get <em>Lumen.</em></h2>
+<section id="install"><small><i></i> Version 1.0.1 preview</small><h2>Get <em>Lumen.</em></h2>
 <p>For Apple silicon Macs running macOS 26 or later. Open the disk image and drag Lumen to Applications.</p>
 <p>This preview is ad hoc signed. It has no Developer ID signature or Apple notarization, so macOS may block it from opening.</p>
 <div class="actions">
-<a class="download" href="https://github.com/send2r/lumen/releases/download/v1.0-preview/Lumen-1.0-preview-arm64.dmg">Download DMG · 23.5 MB ↓</a>
+<a class="download" href="https://github.com/send2r/lumen/releases/download/v1.0.1-preview/Lumen-1.0.1-preview-arm64.dmg">Download DMG · 23.5 MB ↓</a>
 <a class="coffee" href="https://buymeacoffee.com/send2r">Buy me a coffee <span aria-hidden="true">↗</span></a>
 </div>
-<details><summary>Verify the download · SHA-256</summary><code>8c9b24ad42a67536f5c268e2b541ae173218cb8aa759a6428449c5eecd0ff13f</code></details></section>
+<details><summary>Verify the download · SHA-256</summary><code>dfe0caf903e6d9d3a28e032e06d3ae3485cc6b6ab4274d79166e6ea6c746766a</code></details></section>
 </main>
-<footer><a class="brand" href="#"><img src="assets/icon.png" width="36" height="36" alt="">Lumen</a><a href="https://github.com/send2r/lumen/releases">Release notes ↗</a></footer></body></html>
+<footer><a class="brand" href="#"><img src="assets/icon.png" width="36" height="36" alt="">Lumen</a><button id="share" hidden aria-live="polite">Share Lumen ↗</button><a href="https://github.com/send2r/lumen/releases">Release notes ↗</a></footer></body></html>
