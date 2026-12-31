@@ -1,10 +1,4 @@
-// Set this to the creator's verified HTTPS profile to enable tips.
-const supportURL = '';
 const $ = id => document.getElementById(id);
-if (supportURL) {
-  $('coffee').href = supportURL;
-  $('coffee').hidden = false;
-}
 const frames = [
   ['Hark','warp','Warp','Violet beads forming a luminous radial pattern'],
   ['Hark','sand','Sand Dollar','A circle of intertwined green loops'],

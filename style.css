@@ -7,16 +7,16 @@ button{cursor:pointer;font:inherit;color:inherit;background:none;border:0}
 header,footer,nav,.brand,.caption,.download,small,.top,.switch{display:flex;align-items:center}
 header,footer{height:90px;justify-content:space-between;border-bottom:1px solid var(--line)}
 .brand{font-size:23px;letter-spacing:-1px;font-weight:680;gap:7px}
-nav,footer,.top{font-size:14px;font-weight:550}nav{gap:36px;color:#c3c2c6}
+nav,footer,.top{font-size:14px;font-weight:550}nav{gap:24px;color:#c3c2c6}
 .top{border:1px solid #444448;border-radius:25px;padding:10px 18px;gap:12px}.top span,h1 span{color:var(--accent)}
 #stage,#library{display:grid;grid-template-columns:40% 60%;align-items:center;padding:clamp(45px,6vw,90px) 0 65px}
 .copy{position:relative;z-index:1}
 small{font:500 11px/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.5px;gap:10px;color:#bbb9b9}
 i{display:block;width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px #ff692699}
-h1{font-size:clamp(75px,9vw,136px);line-height:1;margin:22px 0 12px;font-weight:680;letter-spacing:-.085em}
-h2{margin:20px 0 0;font-size:clamp(42px,5vw,74px);letter-spacing:-.055em;line-height:1.05;font-weight:550}
+h1{font-size:clamp(75px,9vw,136px);line-height:1;margin:22px 0 12px;font-weight:680;letter-spacing:-.046em}
+h2{margin:20px 0 0;font-size:clamp(42px,5vw,74px);letter-spacing:-.035em;line-height:1.05;font-weight:550}
 .copy h2{font-size:clamp(32px,3.45vw,52px);margin:0}
-em{font-family:Georgia,serif;font-weight:400;letter-spacing:-.05em}
+em{font-family:Georgia,serif;font-weight:400;letter-spacing:-.025em}
 p{font-size:clamp(16px,1.32vw,19px);line-height:1.55;color:var(--dim);max-width:23em;margin:22px 0 30px}
 .download{display:inline-flex;gap:12px;color:#180b02;background:var(--accent);border-radius:40px;padding:17px 26px;font-weight:650}
 .download:hover{background:#ff9864;color:black}
