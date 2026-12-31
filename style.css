@@ -77,3 +77,4 @@ p{margin:16px auto 21px}.display{margin-top:22px}.caption{gap:6px}.caption div{m
 }
 #share{color:var(--accent);padding:12px 0}
 #share:hover{text-decoration:underline}
+@container (max-width:340px){.file-size{display:none}}
