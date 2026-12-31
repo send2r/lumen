@@ -47,7 +47,23 @@ article p{margin:0;font-size:16px}
 #install{padding:80px 0;text-align:center}#install small{justify-content:center}
 #install p{max-width:530px;margin:20px auto}#install p+p{font-size:15px;color:#cbc5bf}
 details{color:#aaa;margin:25px 0 0;font-size:14px}summary{cursor:pointer}code{display:block;overflow-wrap:anywhere;margin-top:12px}
-footer{border-bottom:0}#coffee{color:var(--accent)}
+footer{border-bottom:0}
+.actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap;container-type:inline-size}
+#install .actions{justify-content:center}
+.coffee{display:inline-flex;align-items:center;gap:4px;min-height:44px;color:var(--accent);font-size:15px;font-weight:550}
+.coffee:hover{text-decoration:underline;text-underline-offset:4px}
+@container (max-width:410px){
+  .download{padding:15px 14px;gap:6px;font-size:14px}
+  .coffee{font-size:14px}
+}
+@container (max-width:340px){
+  .download{padding:14px 8px;font-size:13px}
+  .download svg,.coffee span{display:none}
+  .coffee{font-size:13px}
+  #install .download{letter-spacing:-.3px}
+}
+@media(max-width:950px){.actions{gap:8px 12px}}
+@media(max-width:800px){.actions{justify-content:center}}
 @media(max-width:800px){
 nav{display:none}header{height:70px}#stage,#library{grid-template-columns:100%;padding:36px 0}
 .copy{text-align:center}.copy small{justify-content:center}h1{font-size:clamp(70px,17vw,105px);margin:16px 0 8px}
